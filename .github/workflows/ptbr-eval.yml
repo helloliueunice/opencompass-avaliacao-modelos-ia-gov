@@ -1,0 +1,39 @@
+name: ptbr_eval
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ptbr_unit_tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          grep -v '^torch' requirements/runtime.txt | grep -v 'rouge_chinese' | grep -v '^#' | grep -v '^$' > /tmp/runtime.txt
+          python -m pip install -r /tmp/runtime.txt
+          python -m pip install 'rouge_chinese @ git+https://github.com/Isaac-JL-Chen/rouge_chinese.git@master'
+          python -m pip install pytest
+          python -m pip install -e . --no-deps
+      - name: Validate LICENSE preservation
+        run: |
+          test -f LICENSE
+          grep -q "Apache License" LICENSE
+          grep -q "Copyright 2020 OpenCompass Authors" LICENSE
+          grep -q "README_pt-BR.md" README.md
+      - name: Run PT-BR unit tests
+        run: |
+          python -m pytest tests/ptbr -c tests/pytest.ini -q
