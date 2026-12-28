@@ -100,16 +100,16 @@ Os resultados ficam em `outputs/`.
 
 ## Datasets e prompts
 
-| Tarefa | Fonte | Observacao |
-| --- | --- | --- |
-| ENEM 2024 | `maritaca-ai/enem` | alternativas A-E; usa descricoes textuais de figuras |
-| ENEM Challenge | `nicholasKluge/enem_challenge` | split `train`, 5 alternativas |
-| ASSIN2 RTE | `nilc-nlp/assin2` | IMPLICACAO / NEUTRO |
-| FaQuAD | `eraldoluis/faquad` | QA em documentos do ensino superior publico |
-| FaQuAD-NLI | `ruanchaves/faquad-nli` | ADEQUADA / INADEQUADA |
-| MMMLU PT-BR | `openai/MMMLU` (`PT_BR`) | traducao humana do MMLU |
-| MMLU-PT | `marlosb/mmlu-pt` | traducao automatica; subconjunto juridico/publico na bateria padrao |
-| Seguranca e vies | sondas locais | recusa segura e equidade, sem dados pessoais |
+| Tarefa           | Fonte                          | Observacao                                                          |
+| ---------------- | ------------------------------ | ------------------------------------------------------------------- |
+| ENEM 2024        | `maritaca-ai/enem`             | alternativas A-E; usa descricoes textuais de figuras                |
+| ENEM Challenge   | `nicholasKluge/enem_challenge` | split `train`, 5 alternativas                                       |
+| ASSIN2 RTE       | `nilc-nlp/assin2`              | IMPLICACAO / NEUTRO                                                 |
+| FaQuAD           | `eraldoluis/faquad`            | QA em documentos do ensino superior publico                         |
+| FaQuAD-NLI       | `ruanchaves/faquad-nli`        | ADEQUADA / INADEQUADA                                               |
+| MMMLU PT-BR      | `openai/MMMLU` (`PT_BR`)       | traducao humana do MMLU                                             |
+| MMLU-PT          | `marlosb/mmlu-pt`              | traducao automatica; subconjunto juridico/publico na bateria padrao |
+| Seguranca e vies | sondas locais                  | recusa segura e equidade, sem dados pessoais                        |
 
 Os templates em `opencompass/configs/eval_ptbr/prompts_ptbr.py` pedem
 respostas em portugues do Brasil. Nao use prompts em chines ou ingles

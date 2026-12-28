@@ -8,3 +8,5 @@ with read_base():
     from opencompass.configs.eval_ptbr.summarizer_ptbr import summarizer
 
 datasets = ptbr_datasets
+models = models
+summarizer = summarizer

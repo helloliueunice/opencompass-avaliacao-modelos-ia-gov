@@ -61,7 +61,13 @@ repos:
                 .*\.md.template|
                 opencompass/configs/ |
                 examples/|
-                autotest/all/
+                autotest/all/|
+                README_pt-BR\.md|
+                ADAPTACAO_PTBR\.md|
+                opencompass/datasets/ptbr_.*|
+                tools/relatorio_ptbr\.py|
+                tests/ptbr/.*|
+                configs/eval_ptbr/.*
             )
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v5.0.0

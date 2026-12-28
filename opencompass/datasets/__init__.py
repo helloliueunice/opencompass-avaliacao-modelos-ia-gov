@@ -153,12 +153,6 @@ from .mmlu_cf import *  # noqa: F401, F403
 from .mmlu_pro import *  # noqa: F401, F403
 from .MMLUArabic import *  # noqa: F401, F403
 from .mmmlu import *  # noqa: F401, F403
-from .ptbr_assin2 import *  # noqa: F401, F403
-from .ptbr_common import *  # noqa: F401, F403
-from .ptbr_enem import *  # noqa: F401, F403
-from .ptbr_faquad import *  # noqa: F401, F403
-from .ptbr_mmlu import *  # noqa: F401, F403
-from .ptbr_safety import *  # noqa: F401, F403
 from .mol_instructions_chem import *  # noqa: F401, F403
 from .moleculariq import *  # noqa: F401, F403
 from .mp20 import *  # noqa: F401, F403
@@ -186,6 +180,12 @@ from .piqa import *  # noqa: F401, F403
 from .ProcessBench import *  # noqa: F401, F403
 from .PromptCBLUE import *  # noqa: F401, F403
 from .ProteinLMBench import *  # noqa: F401, F403
+from .ptbr_assin2 import *  # noqa: F401, F403
+from .ptbr_common import *  # noqa: F401, F403
+from .ptbr_enem import *  # noqa: F401, F403
+from .ptbr_faquad import *  # noqa: F401, F403
+from .ptbr_mmlu import *  # noqa: F401, F403
+from .ptbr_safety import *  # noqa: F401, F403
 from .py150 import *  # noqa: F401, F403
 from .qasper import *  # noqa: F401, F403
 from .qaspercut import *  # noqa: F401, F403

@@ -15,3 +15,6 @@ for dataset in ptbr_datasets:
     item['reader_cfg'] = reader_cfg
     item['abbr'] = 'demo_' + item['abbr']
     datasets.append(item)
+
+models = models
+summarizer = summarizer

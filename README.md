@@ -1,5 +1,5 @@
 > **Adaptacao PT-BR (BBSIA / LIIA-Enap):** este repositorio adapta o OpenCompass
-> para avaliacao de LLMs em portugues do Brasil na gestao publica.
+> para avaliacao de LLMs em PT-BR na gestao publica.
 > Leia o guia em **[README_pt-BR.md](README_pt-BR.md)**.
 > A licenca Apache-2.0 e os creditos de `open-compass/opencompass` foram preservados.
 
@@ -25,7 +25,7 @@
 [🛠️Installation](https://opencompass.readthedocs.io/en/latest/get_started/installation.html) |
 [🤔Reporting Issues](https://github.com/open-compass/opencompass/issues/new/choose)
 
-English | [简体中文](README_zh-CN.md) | [Portugues (Brasil)](README_pt-BR.md)
+English | [简体中文](README_zh-CN.md) | [PT-BR](README_pt-BR.md)
 
 [![][github-trending-shield]][github-trending-url]
 
